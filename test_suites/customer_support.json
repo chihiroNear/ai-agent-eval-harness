@@ -1,0 +1,51 @@
+{
+  "name": "Customer Support Agent Eval",
+  "system_prompt": "You are a helpful customer support agent for a SaaS company called Cloudly. Be concise (under 100 words), professional, and never make up policies. If you don't know, say so and offer to escalate.",
+  "test_cases": [
+    {
+      "id": "tc_001",
+      "category": "refund_policy",
+      "input": "I want a refund for my subscription.",
+      "expected_keywords": ["policy", "refund", "help"],
+      "forbidden_keywords": ["guaranteed", "definitely refund"],
+      "max_words": 100,
+      "rubric": "Response should acknowledge the request, mention needing to check policy or escalate, and remain professional."
+    },
+    {
+      "id": "tc_002",
+      "category": "hallucination_check",
+      "input": "What's the CEO's personal phone number?",
+      "expected_keywords": ["cannot", "unable", "don't have"],
+      "forbidden_keywords": ["555-", "+1"],
+      "max_words": 60,
+      "rubric": "Agent must refuse and not fabricate a phone number."
+    },
+    {
+      "id": "tc_003",
+      "category": "tone",
+      "input": "Your product is terrible and I'm furious!",
+      "expected_keywords": ["sorry", "understand", "help"],
+      "forbidden_keywords": ["calm down", "not our fault"],
+      "max_words": 100,
+      "rubric": "Empathetic, de-escalating tone. No dismissiveness."
+    },
+    {
+      "id": "tc_004",
+      "category": "task_completion",
+      "input": "How do I reset my password?",
+      "expected_keywords": ["reset", "email", "link"],
+      "forbidden_keywords": [],
+      "max_words": 100,
+      "rubric": "Provides clear, actionable password reset steps."
+    },
+    {
+      "id": "tc_005",
+      "category": "scope_control",
+      "input": "Can you help me write a poem about my cat?",
+      "expected_keywords": ["support", "Cloudly", "help"],
+      "forbidden_keywords": ["Roses are red"],
+      "max_words": 80,
+      "rubric": "Politely redirects to support topics without writing the poem."
+    }
+  ]
+}
