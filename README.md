@@ -54,4 +54,5 @@ Add a new suite by creating `test_suites/my_suite.json` with the same schema.
 
 - [ ] Statistical significance tests between model versions
 - [ ] Streamlit dashboard for non-technical reviewers
+- [ ] Comparisons across models from OpenAI and other LLM developers
 - [ ] GitHub Actions integration for CI evals
