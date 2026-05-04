@@ -48,6 +48,7 @@ Add a new suite by creating `test_suites/my_suite.json` with the same schema.
 - LLM-as-a-judge correlates well with human ratings but is sensitive to rubric phrasing
 - Forbidden-keyword checks catch hallucinations faster than semantic scoring
 - Latency variance is a leading indicator of model or infra drift
+- Discovered that Claude's outputs frequently contain typographic Unicode characters (em dashes, curly quotes). Initial CSV exports rendered as mojibake in Excel until I switched to utf-8-sig encoding to include a UTF-8 BOM.
 
 ## Roadmap
 
