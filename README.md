@@ -36,6 +36,9 @@ python run_eval.py
 │ tc_003 │ tone               │ 0.88            │ 0.90        │ 1.1s    │
 ```
 
+Real output (LLM responses with corresponding scores)
+![Sample eval run](docs/sample_output.png)
+
 ## Extending
 
 Add a new suite by creating `test_suites/my_suite.json` with the same schema.
