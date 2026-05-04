@@ -41,7 +41,7 @@ def main():
     # Persist
     ts = datetime.now().strftime("%Y%m%d_%H%M%S")
     out = Path("results") / f"eval_{ts}.csv"
-    df.to_csv(out, index=False)
+    df.to_csv(out, index=False, encoding="utf-8-sig")
     console.print(f"\n[dim]Saved: {out}[/]")
 
 if __name__ == "__main__":
